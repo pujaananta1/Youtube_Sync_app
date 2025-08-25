@@ -66,7 +66,7 @@ A modern, real-time YouTube synchronization application that enables multiple us
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/youtube-sync.git
+   git clone https://github.com/pujaananta1/Youtube_Sync_app.git
    cd youtube-sync
    ```
 
