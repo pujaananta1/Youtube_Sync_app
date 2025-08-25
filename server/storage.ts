@@ -45,6 +45,15 @@ export class MemStorage implements IStorage {
     const room: Room = {
       ...insertRoom,
       id,
+      settings: insertRoom.settings || null,
+      isPrivate: insertRoom.isPrivate || null,
+      currentVideoUrl: insertRoom.currentVideoUrl || null,
+      currentVideoId: insertRoom.currentVideoId || null,
+      currentVideoTitle: insertRoom.currentVideoTitle || null,
+      currentVideoChannel: insertRoom.currentVideoChannel || null,
+      currentVideoTime: insertRoom.currentVideoTime || null,
+      isPlaying: insertRoom.isPlaying || null,
+      videoQueue: Array.isArray(insertRoom.videoQueue) ? insertRoom.videoQueue : null,
       createdAt: new Date(),
     };
     this.rooms.set(id, room);
@@ -78,6 +87,8 @@ export class MemStorage implements IStorage {
     const user: User = {
       ...insertUser,
       id,
+      roomId: insertUser.roomId || null,
+      isOnline: insertUser.isOnline || null,
       joinedAt: new Date(),
     };
     this.users.set(id, user);

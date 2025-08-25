@@ -67,7 +67,19 @@ export default function Room() {
     );
   }
 
-  const { room, users, activities } = roomData;
+  const { room, users = [], activities = [] } = roomData || {};
+
+  if (!room) {
+    return (
+      <div className="min-h-screen bg-navy-dark text-white flex items-center justify-center">
+        <div className="text-center">
+          <i className="fas fa-exclamation-triangle text-6xl text-red-400 mb-4"></i>
+          <h1 className="text-2xl font-bold mb-2">Room Not Found</h1>
+          <p className="text-gray-400">The room you're looking for doesn't exist or has been deleted.</p>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-navy-dark text-white">

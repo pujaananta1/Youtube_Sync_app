@@ -64,7 +64,7 @@ export default function VideoPlayer({ room }: VideoPlayerProps) {
           destroyPlayer(playerRef.current);
         }
         
-        playerRef.current = createPlayer(containerRef.current!, room.currentVideoId, {
+        playerRef.current = createPlayer(containerRef.current!, room.currentVideoId!, {
           onReady: () => {
             setIsLoading(false);
             if (room.isPlaying) {
