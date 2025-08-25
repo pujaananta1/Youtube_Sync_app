@@ -1,4 +1,5 @@
 # YouTube Sync - Watch Together App
+👉 [Live Demo on Render](https://youtube-sync-app-1o9v.onrender.com)
 
 A modern, real-time YouTube synchronization application that enables multiple users to watch videos together in synchronized rooms. Built with React, Express, and YouTube's Iframe API.
 
@@ -110,5 +111,7 @@ The app will automatically start both frontend and backend services on port 5000
 - **Room Settings**: Toggle auto-sync, queue permissions, and more
 - **Activity Feed**: Monitor user joins, video changes, and controls
 
-## 🏗️ Project Structure
+## 🚀 Deployment (Render)
 
+You can deploy the app easily on [Render](https://render.com):
+ 
